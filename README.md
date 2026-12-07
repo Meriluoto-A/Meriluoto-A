@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I'm Anne, an engineer with 15 years of experience in project management, innovation and business development.
+I'm Anne, an engineer with 15 years of experience in innovation, commercialization and project portfolio management.
 
 Currently learning data analytics, Python, SQL, Power BI and data science through hands-on projects and professional certificates.
 
