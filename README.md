@@ -29,16 +29,16 @@ Interested in turning data into insights for better business decisions.
 - 📈 Business Analytics Portfolio
 - 📊 Power BI Dashboards (in progress)
 
-##**📚 Certifications**
- -✅ Google Data Analytics Professional Certificate
- -🔄 IBM Data Science Professional Certificate (*in progress*)
- -✅ DataCamp Data Analyst in Power BI Career Track (50+ hours; *Microsoft PL-300 is target for 2027*)
+## 📚 Certifications
+- ✅ Google Data Analytics Professional Certificate
+- 🔄 IBM Data Science Professional Certificate (*in progress*)
+- ✅ DataCamp Data Analyst in Power BI Career Track (50+ hours; *Microsoft PL-300 is target for 2027*)
 
-##**🌟 Beyond Work**
- -⚽ Football
- -🎾 Tennis
- -🧶 Knitting
- -📚 Reading & Learning
+##🌟 Beyond Work
+- ⚽ Football
+- 🎾 Tennis
+- 🧶 Knitting
+- 📚 Reading & Learning
 
-**📫 Connect with Me**
+## 📫 Connect with Me
     LinkedIn: https://www.linkedin.com/in/anne-meriluoto-a516158/
