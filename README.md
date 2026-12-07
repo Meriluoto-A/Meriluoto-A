@@ -34,7 +34,7 @@ Interested in turning data into insights for better business decisions.
 - 🔄 IBM Data Science Professional Certificate (*in progress*)
 - ✅ DataCamp Data Analyst in Power BI Career Track (50+ hours; *Microsoft PL-300 is target for 2027*)
 
-##🌟 Beyond Work
+## 🌟 Beyond Work
 - ⚽ Football
 - 🎾 Tennis
 - 🧶 Knitting
